@@ -21,7 +21,7 @@
       "footprints": true,
       "graphics": true,
       "keepouts": true,
-      "lockedItems": true,
+      "lockedItems": false,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -105,7 +105,7 @@
       103,
       103,
       103,
-      103
+      51
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
