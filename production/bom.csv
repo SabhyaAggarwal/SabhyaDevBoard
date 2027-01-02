@@ -1,27 +1,27 @@
-Type,Item,Used for / file,Qty per unit,Qty for 5,Supplier,Part number,Unit price USD,Total USD,Price status,Notes
-Order,"Bare PCB (4-layer, 0.8 mm, black, ENIG)",SabhyaDevBoard.zip in pcb-production.zip,1,5,JLCPCB,,6.64,33.20,Quoted,Plugged vias
-Order,"PCB assembly, both sides",bom.csv + positions.csv in pcb-production.zip,1,5,JLCPCB,,27.69,138.47,Quoted,"Setup 51.50, stencil 16.54, parts 28.00, feeders 23.25, soldering 2.14, fixture 16.54, packaging 0.50"
-Order,Edge rail removal,Option: Depanel boards & edge rail,1,5,JLCPCB,,0.66,3.31,Quoted,Boards arrive at final size
-Order,PCB shipping to India,,1,1,JLCPCB (UPS Worldwide Express Saver),,9.45,9.45,Estimate,For about 0.48 kg; before duty and GST
-Order,"Case top, SLM 316L stainless steel",case-top.step,1,5,JLC3DP,,5.26,26.30,Quoted,Final price after JLC reviews the file
-Order,"Case bottom, SLM 316L stainless steel",case-bottom.step,1,5,JLC3DP,,5.26,26.30,Quoted,Final price after JLC reviews the file
-Order,Case shipping to India,,1,1,JLC3DP (UPS Worldwide Express Saver),,9.45,9.45,Estimate,Before duty and GST
-Buy,Steel dowel pin 1.5 x 4 mm,Joins the case halves,2,12,Local or online,,,,Not priced,"10 needed, 2 spare"
-Buy,"Two-part metal epoxy, small pack",Glues the pins in,,1,Local hardware shop,,,,Not priced,Keep it off the board
-Buy,"Wet/dry sandpaper 240, 400, 800 grit",Smooths the printed steel,,1,Local hardware shop,,,,Not priced,One sheet of each
-Included in assembly,RP2040 microcontroller,U3,1,5,LCSC / JLCPCB,C2040,1.0979,5.490,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Flash 16 MB W25Q128JVPIQ,U4,1,5,LCSC / JLCPCB,C190862,3.0339,15.169,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,USB-C plug 24P GTJB 040,U1,1,5,LCSC / JLCPCB,C3151751,0.1396,0.698,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,40-pin FPC connector FPC-05F-40PH20,FPC1,1,5,LCSC / JLCPCB,C2856812,0.2157,1.079,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,3.3 V regulator AP2112K-3.3,U2,1,5,LCSC / JLCPCB,C51118,0.1552,0.776,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,12 MHz crystal ABM8-272-T3,U5,1,5,LCSC / JLCPCB,C20625731,0.4829,2.414,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,BOOTSEL button B3U-1000P,BOOTSEL,1,5,LCSC / JLCPCB,C231329,0.1627,0.814,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Capacitor 10uF 0603,C1 C6,2,10,LCSC / JLCPCB,C96446,0.0227,0.227,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Capacitor 100nF 0402,C2 C3 C5 C8 C9 C10 C11 C18,8,40,LCSC / JLCPCB,C1525,0.0021,0.084,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Capacitor 1uF 0402,C4 C15,2,10,LCSC / JLCPCB,C52923,0.004,0.040,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Capacitor 15pF 0402,C16 C17,2,10,LCSC / JLCPCB,C1548,0.0016,0.016,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Resistor 5.1k 0402,R1,1,5,LCSC / JLCPCB,C25905,0.0008,0.004,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Resistor 27R 0402,R2 R3,2,10,LCSC / JLCPCB,C25100,0.0013,0.013,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Resistor 1k 0402,R4 R6,2,10,LCSC / JLCPCB,C11702,0.0009,0.009,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Included in assembly,Resistor 10k 0402,R5,1,5,LCSC / JLCPCB,C25744,0.0008,0.004,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately
-Total,All orders and shipping for 5,,,,,,,246.48,Before duty and GST,"49.30 USD per finished unit; pins, glue and sandpaper not included"
+Type,Item,Used for / file,Qty per unit,Qty for 5,Supplier,Part number,Unit price USD,Total USD,Price status,Notes,Link
+Order,"Bare PCB (4-layer, 0.8 mm, black, ENIG)",SabhyaDevBoard.zip in pcb-production.zip,1,5,JLCPCB,,6.64,33.20,Quoted,Plugged vias,https://cart.jlcpcb.com/quote
+Order,"PCB assembly, both sides",bom.csv + positions.csv in pcb-production.zip,1,5,JLCPCB,,27.69,138.47,Quoted,"Setup 51.50, stencil 16.54, parts 28.00, feeders 23.25, soldering 2.14, fixture 16.54, packaging 0.50",https://cart.jlcpcb.com/quote
+Order,Edge rail removal,Option: Depanel boards & edge rail,1,5,JLCPCB,,0.66,3.31,Quoted,Boards arrive at final size,https://cart.jlcpcb.com/quote
+Order,PCB shipping to India,,1,1,JLCPCB (UPS Worldwide Express Saver),,9.45,9.45,Estimate,For about 0.48 kg; before duty and GST,https://cart.jlcpcb.com/quote
+Order,"Case top, SLM 316L stainless steel",case-top.step,1,5,JLC3DP,,5.26,26.30,Quoted,Final price after JLC reviews the file,https://jlc3dp.com/3d-printing-quote
+Order,"Case bottom, SLM 316L stainless steel",case-bottom.step,1,5,JLC3DP,,5.26,26.30,Quoted,Final price after JLC reviews the file,https://jlc3dp.com/3d-printing-quote
+Order,Case shipping to India,,1,1,JLC3DP (UPS Worldwide Express Saver),,9.45,9.45,Estimate,Before duty and GST,https://jlc3dp.com/3d-printing-quote
+Buy,"Steel dowel pin 1.5 x 4 mm, 304 stainless, pack of 200",Joins the case halves,2,1,Amazon India,,7.45,7.45,Listed,698 INR. 10 needed for 5 units,https://www.amazon.in/Dowel-Stainless-Steel-Pieces-Grade/dp/B0CQY2R28F
+Buy,"Araldite Standard two-part epoxy, 36 g",Glues the pins in,,1,Flipkart,,2.37,2.37,Listed,222 INR. Keep it off the board,https://www.flipkart.com/araldite-standard-36g-strongest-epoxy-adhesive-bond-fix-repair-diy-anything/p/itm7ae1dc8542348
+Buy,"Wet/dry sandpaper, 17 sheets, 60 to 3000 grit",Smooths the printed steel,,1,Amazon India,,5.33,5.33,Listed,499 INR. Use 220 then 400 then 800,https://www.amazon.in/17-Nos-Silicon-Carbide-Assorted/dp/B0CRSQGJJ5
+Included in assembly,RP2040 microcontroller,U3,1,5,LCSC / JLCPCB,C2040,1.0979,5.490,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C2040.html
+Included in assembly,Flash 16 MB W25Q128JVPIQ,U4,1,5,LCSC / JLCPCB,C190862,3.0339,15.169,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C190862.html
+Included in assembly,USB-C plug 24P GTJB 040,U1,1,5,LCSC / JLCPCB,C3151751,0.1396,0.698,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C3151751.html
+Included in assembly,40-pin FPC connector FPC-05F-40PH20,FPC1,1,5,LCSC / JLCPCB,C2856812,0.2157,1.079,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C2856812.html
+Included in assembly,3.3 V regulator AP2112K-3.3,U2,1,5,LCSC / JLCPCB,C51118,0.1552,0.776,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C51118.html
+Included in assembly,12 MHz crystal ABM8-272-T3,U5,1,5,LCSC / JLCPCB,C20625731,0.4829,2.414,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C20625731.html
+Included in assembly,BOOTSEL button B3U-1000P,BOOTSEL,1,5,LCSC / JLCPCB,C231329,0.1627,0.814,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C231329.html
+Included in assembly,Capacitor 10uF 0603,C1 C6,2,10,LCSC / JLCPCB,C96446,0.0227,0.227,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C96446.html
+Included in assembly,Capacitor 100nF 0402,C2 C3 C5 C8 C9 C10 C11 C18,8,40,LCSC / JLCPCB,C1525,0.0021,0.084,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C1525.html
+Included in assembly,Capacitor 1uF 0402,C4 C15,2,10,LCSC / JLCPCB,C52923,0.004,0.040,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C52923.html
+Included in assembly,Capacitor 15pF 0402,C16 C17,2,10,LCSC / JLCPCB,C1548,0.0016,0.016,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C1548.html
+Included in assembly,Resistor 5.1k 0402,R1,1,5,LCSC / JLCPCB,C25905,0.0008,0.004,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C25905.html
+Included in assembly,Resistor 27R 0402,R2 R3,2,10,LCSC / JLCPCB,C25100,0.0013,0.013,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C25100.html
+Included in assembly,Resistor 1k 0402,R4 R6,2,10,LCSC / JLCPCB,C11702,0.0009,0.009,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C11702.html
+Included in assembly,Resistor 10k 0402,R5,1,5,LCSC / JLCPCB,C25744,0.0008,0.004,Reference,LCSC price for this quantity; fitted by JLCPCB so do not buy separately,https://www.lcsc.com/product-detail/C25744.html
+Total,Everything for 5 units,,,,,,,261.63,Before duty and GST,52.33 USD per finished unit; delivery from Amazon and Flipkart not included,
